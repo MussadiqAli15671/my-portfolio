@@ -3,7 +3,12 @@ import { useTranslation } from "react-i18next";
 import "./header.css";
 import { Link } from "react-router-dom";
 
-export default function Header() {
+type HeaderProps = {
+  theme: "dark" | "light";
+  onThemeChange: () => void;
+};
+
+export default function Header({ theme, onThemeChange }: HeaderProps) {
   const [open, setOpen] = useState(false);
   const { t, i18n } = useTranslation();
 
@@ -23,6 +28,16 @@ export default function Header() {
       {/* ===== TOGGLE BUTTON ===== */}
       <button className="header-toggle" onClick={() => setOpen(!open)}>
         <i className={`bi ${open ? "bi-x" : "bi-list"}`} />
+      </button>
+
+      <button
+        className="theme-toggle"
+        type="button"
+        onClick={onThemeChange}
+        aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+        title={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+      >
+        <i className={`bi ${theme === "dark" ? "bi-sun-fill" : "bi-moon-stars-fill"}`} />
       </button>
 
       {/* ===== SIDEBAR ===== */}
@@ -61,6 +76,11 @@ export default function Header() {
             <li>
               <Link to="/projects" onClick={() => setOpen(false)}>
                 {t("header.menu.projects")}
+              </Link>
+            </li>
+            <li>
+              <Link to="/certificates" onClick={() => setOpen(false)}>
+                {t("header.menu.certificates")}
               </Link>
             </li>
             <li>

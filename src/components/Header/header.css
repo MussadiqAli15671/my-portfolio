@@ -35,6 +35,34 @@
   z-index: 999999;
 }
 
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 78px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid rgba(20, 157, 221, 0.55);
+  background: rgba(2, 8, 20, 0.92);
+  color: #ffd166;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 999999;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: #149ddd;
+  color: white;
+  transform: translateY(-2px);
+}
+
+html[dir="rtl"] .theme-toggle {
+  right: auto;
+  left: 78px;
+}
+
 /* ================= PROFILE ================= */
 
 .profile-img {

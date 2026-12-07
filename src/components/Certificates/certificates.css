@@ -1,0 +1,125 @@
+.certificates-section {
+  background: linear-gradient(180deg, #020814 0%, #071426 100%);
+  padding: 90px 0;
+  color: white;
+}
+
+.certificates-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.certificates-title h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.certificates-title p {
+  max-width: 760px;
+  margin: 0 auto;
+  opacity: 0.8;
+}
+
+.certificate-card {
+  height: 100%;
+  min-height: 280px;
+  background: #08111f;
+  border: 1px solid rgba(20, 157, 221, 0.18);
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.48);
+  transition: 0.4s ease;
+  transform-style: preserve-3d;
+}
+
+.certificate-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(20, 157, 221, 0.55);
+  box-shadow: 0 24px 45px rgba(20, 157, 221, 0.28);
+}
+
+.certificate-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  background: linear-gradient(135deg, #149ddd, #7cf3ff);
+  color: #020814;
+  font-size: 26px;
+  box-shadow: 0 10px 24px rgba(20, 157, 221, 0.28);
+}
+
+.certificate-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.certificate-issuer {
+  color: #7cf3ff;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.certificate-date {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #aebfd0;
+  font-size: 13px;
+}
+
+.certificate-description {
+  margin: 0;
+  color: #c3d1df;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.certificate-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(20, 157, 221, 0.22);
+}
+
+.certificate-meta {
+  margin: 8px 0;
+  color: #c3d1df;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.certificate-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  color: #7cf3ff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.certificate-link:hover {
+  color: #149ddd;
+}
+
+@media (max-width: 768px) {
+  .certificates-section {
+    padding: 70px 0;
+  }
+
+  .certificates-title h2 {
+    font-size: 28px;
+  }
+
+  .certificate-card {
+    min-height: 0;
+    padding: 24px;
+  }
+}

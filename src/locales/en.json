@@ -64,9 +64,39 @@
       "resume": "Resume",
       "skills": "Skills",
       "projects": "Projects",
+      "certificates": "Certificates",
       "services": "Services",
       "events": "Events",
       "contact": "Contact"
+    }
+  },
+  "certificates": {
+    "seo": {
+      "title": "Professional Certificates",
+      "description": "Professional certifications and achievements earned by Mussadiq Ali.",
+      "keywords": "Mussadiq Ali certificates, professional certifications, software certifications"
+    },
+    "title": "Certificates",
+    "subtitle": "Professional certifications and achievements.",
+    "items": {
+      "certificate1": {
+        "title": "Certificate Title",
+        "issuer": "Issuing Organization",
+        "date": "Add completion date",
+        "description": "Add the certificate description or credential details here."
+      },
+      "certificate2": {
+        "title": "Certificate Title",
+        "issuer": "Issuing Organization",
+        "date": "Add completion date",
+        "description": "Add the certificate description or credential details here."
+      },
+      "certificate3": {
+        "title": "Certificate Title",
+        "issuer": "Issuing Organization",
+        "date": "Add completion date",
+        "description": "Add the certificate description or credential details here."
+      }
     }
   },
   "hero": {

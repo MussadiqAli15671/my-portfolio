@@ -7,6 +7,7 @@ import Services from "../components/Services/Services";
 import Contact from "../components/Contact/Contact";
 import { Helmet } from "react-helmet-async";
 import Events from "../components/Events/Events";
+import Certificates from "../components/Certificates/Certificates";
 
 export default function HomePage() {
   return (
@@ -39,6 +40,7 @@ export default function HomePage() {
       <About />
           
       <Portfolio />
+      <Certificates />
       <Events />
       <Services />
       <Contact />

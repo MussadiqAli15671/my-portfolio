@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Routes, Route } from "react-router-dom";
 import AOS from "aos";
@@ -19,9 +19,19 @@ import EventsPage from "./pages/EventsPage";
 import PersonSchema from "./components/SEO/PersonSchema";
 import ServiceSchema from "./components/SEO/ServiceSchema";
 import SkillsPage from "./pages/SkillsPage";
+import CertificatesPage from "./pages/CertificatesPage";
 
 export default function App() {
   const { i18n } = useTranslation();
+  const [theme, setTheme] = useState<"dark" | "light">(() => {
+    const savedTheme = localStorage.getItem("theme");
+    return savedTheme === "light" ? "light" : "dark";
+  });
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("theme", theme);
+  }, [theme]);
 
   useEffect(() => {
     AOS.init({
@@ -39,7 +49,12 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <Header />
+      <Header
+        theme={theme}
+        onThemeChange={() =>
+          setTheme((currentTheme) => (currentTheme === "dark" ? "light" : "dark"))
+        }
+      />
 
       <main className="app-main">
         <Routes>
@@ -47,6 +62,7 @@ export default function App() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/resume" element={<ResumePage />} />
           <Route path="/skills" element={<SkillsPage />} />
+          <Route path="/certificates" element={<CertificatesPage />} />
           <Route path="/projects" element={<PortfolioPage />} />
           <Route path="/projects/:id" element={<PortfolioDetails />} />
           <Route path="/services" element={<ServicesPage />} />
