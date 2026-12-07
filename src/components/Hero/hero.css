@@ -47,6 +47,23 @@
   font-weight: 600;
 }
 
+/* ================= EMAIL ================= */
+
+.hero-email {
+  display: block;
+  width: fit-content;
+  margin-bottom: 18px;
+  color: #cfefff;
+  font-size: 17px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.hero-email:hover {
+  color: #7cf3ff;
+  transform: translateY(-2px);
+}
+
 /* ================= SERVICE LINE ================= */
 
 .hero-service {
@@ -141,6 +158,11 @@
 
   .hero p {
     font-size: 18px;
+  }
+
+  .hero-email {
+    margin-inline: auto;
+    font-size: 15px;
   }
 
   .hero-profile {
