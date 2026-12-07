@@ -101,6 +101,14 @@ export default function Hero() {
             {/* ACTIONS */}
             <div className="hero-actions">
               <a
+                href="mailto:mussadiqdev@gmail.com"
+                className="hero-email"
+                aria-label="Email Mussadiq at mussadiqdev@gmail.com"
+              >
+                ✉ mussadiqdev@gmail.com
+              </a>
+
+              <a
                 href="https://wa.me/923105292088"
                 target="_blank"
                 rel="noopener noreferrer"
