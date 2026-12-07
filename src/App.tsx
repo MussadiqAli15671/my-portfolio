@@ -20,6 +20,7 @@ import PersonSchema from "./components/SEO/PersonSchema";
 import ServiceSchema from "./components/SEO/ServiceSchema";
 import SkillsPage from "./pages/SkillsPage";
 import CertificatesPage from "./pages/CertificatesPage";
+import WelcomePopup from "./components/WelcomePopup/WelcomePopup";
 
 export default function App() {
   const { i18n } = useTranslation();
@@ -73,6 +74,7 @@ export default function App() {
 
       <Footer />
       <ScrollTop />
+      <WelcomePopup />
       <PersonSchema />
       <ServiceSchema />
     </div>
